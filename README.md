@@ -4,7 +4,7 @@ Para desenvolver as atividades da disciplina de Computação Gráfica favor util
 
 Alunos:  
 
-- Julio Cesar Cioátio Vanz  
+- Julio Cesar Cioato Vanz  
 - Ranieri Marcos Tiedt  
 - Rian Gustavo Atanagildo  
 

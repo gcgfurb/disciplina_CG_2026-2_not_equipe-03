@@ -9,3 +9,7 @@ O assunto Interface Humano-Computador tem uma relação forte com a área gráfi
 O nosso grupo de pesquisa já fez alguns trabalhos explorando o uso de IUT. Um deles está em: http://caixae-agua.blogspot.com/. Também tem alguns TCCs que usaram está abordagem, por exemplo do orientando Flávio Omar Losada. Ele construiu um aquário virtual, que se quiserem mostrar na apresentação me avisem durante a apresentação que eu mostro, pois está aqui comigo.
 
 [Slides_apresentacao.pptx](Slides_apresentacao.pptx)  
+
+"Uma imagem diz mil palavras".
+A "casca" é mais valorizada pelo usuário.
+Na área gráfica o conceito de interface pode ainda ser mais complicada.
